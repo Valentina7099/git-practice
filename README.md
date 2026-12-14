@@ -20,3 +20,5 @@ source .venv/Scripts/activate
 pip install -r requirements.txt
 ```  
 Дописала строку локально 
+
+Дописала еще одну строку на GitHub
