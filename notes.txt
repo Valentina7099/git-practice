@@ -2,3 +2,4 @@
 # VCS - Version Control System
 print("git - Global Information Tracker")
 Строка 1
+Строка 2
